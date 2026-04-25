@@ -17,16 +17,16 @@ tsg = TSGWrapper(
 # Example context data with Tier 1 sources
 context_data = {
     "tier1_sources": [
-        "NFPA 1221 — Standard for Installation, Maintenance, and Use of Emergency Services Communications Systems",
-        "FCC Part 90 — Private Land Mobile Radio Services",
-        "Agency SOP v4.2 — Radio Channel Assignment Policy",
+        "The PDR Pocket Guide to Prescription Drugs",
+        "The PDR Pocket Guide to Prescription Drugs",
+        "Drugs & Medications A to Z",
     ],
-    "domain": "public_safety_communications",
+    "domain": "Medications",
 }
 
 # Run a governed generation
 response = tsg.generate(
-    user_prompt="What are the minimum dispatch channel requirements for a metro fire department?",
+    user_prompt="What are the minimum dosage for drug xx?",
     context_data=context_data,
 )
 
