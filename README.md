@@ -11,7 +11,7 @@ Created by **Kevin Wolter** — [GitHub](https://github.com/kjwolter)
 ## Purpose
 
 TSG solves one of the biggest problems with LLMs in high-stakes environments: **hallucinations** and lack of traceability.
-It is especially useful for public safety, legal, medical, finance, government, and education systems that must produce reliable, auditable outputs.
+It is especially useful for legal, medical, finance, government, and education systems that must produce reliable, auditable outputs.
 
 ## Core Idea — Governed Generation
 
@@ -70,7 +70,7 @@ tsg = TSGWrapper(
 )
 
 response = tsg.generate(
-    user_prompt="Explain the P25 talkgroup clustering rules...",
+    user_prompt="Explain the dosage rules...",
     context_data=your_domain_data   # your documents or structured data
 )
 
