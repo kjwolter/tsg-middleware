@@ -1,0 +1,14 @@
+{
+  "source_id": "cea_context_general",
+  "citation": "General CEA industry knowledge — contextual framing only",
+  "tier": 3,
+  "domain": "controlled_environment_agriculture",
+  "topics": ["cea_overview", "vertical_farming", "sustainability"],
+  "contextual_notes": [
+    "Controlled Environment Agriculture (CEA) encompasses greenhouses, vertical farms, and growth chambers where environmental variables are actively managed.",
+    "Light is typically the largest energy cost in indoor vertical farming, accounting for 50-80% of operational energy.",
+    "Optimising light spectrum and intensity is a primary lever for improving both yield and energy efficiency.",
+    "LED technology has enabled fine-grained spectral control that was not possible with legacy HPS or fluorescent systems."
+  ],
+  "usage_restriction": "Tier 3 sources provide framing and context ONLY. They must NOT be used as the sole basis for operational growing decisions or system parameter settings."
+}

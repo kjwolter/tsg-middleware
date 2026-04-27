@@ -1,0 +1,81 @@
+{
+  "source_id": "li_et_al_2025_regime",
+  "citation": "Li et al. (2025) - Light Spectrum, Intensity, and Photoperiod effects on indoor crop production",
+  "tier": 1,
+  "domain": "controlled_environment_agriculture",
+  "topics": ["light_regime", "photoperiod", "crop_yield", "photosynthesis"],
+  "data_points": [
+    {
+      "variable_x": "light_regime",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "Control (natural photoperiod)",
+      "value": 6.25,
+      "unit": "g plant⁻¹"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "Dynamic (variable intensity)",
+      "value": 5.45,
+      "unit": "g plant⁻¹"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "Continuous (steady state)",
+      "value": 5.5,
+      "unit": "g plant⁻¹"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "yield_g_per_m2",
+      "treatment": "Control",
+      "value": 395.0,
+      "unit": "g m⁻²"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "yield_g_per_m2",
+      "treatment": "Dynamic",
+      "value": 395.0,
+      "unit": "g m⁻²"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "yield_g_per_m2",
+      "treatment": "Continuous",
+      "value": 350.0,
+      "unit": "g m⁻²"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "Control",
+      "value": 17.75,
+      "unit": "µmol m⁻² s⁻¹"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "Dynamic",
+      "value": 16.0,
+      "unit": "µmol m⁻² s⁻¹"
+    },
+    {
+      "variable_x": "light_regime",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "Continuous",
+      "value": 12.0,
+      "unit": "µmol m⁻² s⁻¹"
+    }
+  ],
+  "safe_ranges": {
+    "yield_g_per_m2": {"min": 300, "max": 500, "optimal_treatment": "Control or Dynamic"},
+    "net_photosynthesis_rate_umol_m2_s": {"min": 10.0, "max": 20.0}
+  },
+  "key_findings": [
+    "Dynamic light regime matched control yield while potentially reducing energy use",
+    "Continuous supplemental lighting reduced yield by approximately 11%",
+    "Net photosynthesis was highest under natural photoperiod control"
+  ]
+}
