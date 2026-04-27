@@ -59,10 +59,13 @@ def main():
     print("  Tiered Source Governance for hallucination-resistant AI")
     print(DIVIDER)
 
+    # Resolve paths relative to THIS script, not the caller's cwd
+    demo_dir = os.path.dirname(os.path.abspath(__file__))
+
     # Initialise TSG with the demo knowledge base
     tsg = TSGWrapper(
-        knowledge_base_path="./knowledge_base",
-        audit_db_path="demo_audit.db",
+        knowledge_base_path=os.path.join(demo_dir, "knowledge_base"),
+        audit_db_path=os.path.join(demo_dir, "demo_audit.db"),
         llm_provider="local",  # No LLM needed for demo
     )
 
