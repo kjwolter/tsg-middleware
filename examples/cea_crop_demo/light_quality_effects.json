@@ -1,0 +1,82 @@
+{
+  "source_id": "li_et_al_2025_light",
+  "citation": "Li et al. (2025) - Light Spectrum, Intensity, and Photoperiod effects on indoor crop production",
+  "tier": 1,
+  "domain": "controlled_environment_agriculture",
+  "topics": ["light_quality", "crop_yield", "photosynthesis", "dry_weight"],
+  "data_points": [
+    {
+      "variable_x": "light_quality",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "W+R (White + Red)",
+      "value": 3.0,
+      "unit": "g plant⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "W+B (White + Blue)",
+      "value": 2.7,
+      "unit": "g plant⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "W+G (White + Green)",
+      "value": 2.3,
+      "unit": "g plant⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "W (White only)",
+      "value": 2.8,
+      "unit": "g plant⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "W+R (White + Red)",
+      "value": 10.0,
+      "unit": "µmol m⁻² s⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "W+B (White + Blue)",
+      "value": 6.5,
+      "unit": "µmol m⁻² s⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "W+G (White + Green)",
+      "value": 9.0,
+      "unit": "µmol m⁻² s⁻¹",
+      "notes": "Approximate value from published figure"
+    },
+    {
+      "variable_x": "light_quality",
+      "variable_y": "net_photosynthesis_rate_umol_m2_s",
+      "treatment": "W (White only)",
+      "value": 9.5,
+      "unit": "µmol m⁻² s⁻¹",
+      "notes": "Approximate value from published figure"
+    }
+  ],
+  "safe_ranges": {
+    "total_dry_weight_g_per_plant": {"min": 2.0, "max": 4.0, "optimal_treatment": "W+R"},
+    "net_photosynthesis_rate_umol_m2_s": {"min": 5.0, "max": 12.0, "optimal_treatment": "W+R"}
+  },
+  "key_findings": [
+    "White + Red supplemental light produced highest dry weight (approx. 3.0 g/plant)",
+    "White + Blue light reduced photosynthetic rate relative to other treatments",
+    "White + Green resulted in lowest overall biomass accumulation"
+  ]
+}

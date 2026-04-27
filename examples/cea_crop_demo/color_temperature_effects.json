@@ -1,0 +1,41 @@
+{
+  "source_id": "li_et_al_2025_color_temp",
+  "citation": "Li et al. (2025) - Light Spectrum, Intensity, and Photoperiod effects on indoor crop production",
+  "tier": 2,
+  "domain": "controlled_environment_agriculture",
+  "topics": ["color_temperature", "crop_yield", "grain_weight"],
+  "data_points": [
+    {
+      "variable_x": "color_temperature_K",
+      "variable_y": "yield_g_per_m2",
+      "treatment": "4500K",
+      "value": 395.0,
+      "unit": "g m⁻²"
+    },
+    {
+      "variable_x": "color_temperature_K",
+      "variable_y": "yield_g_per_m2",
+      "treatment": "3500K",
+      "value": 475.0,
+      "unit": "g m⁻²"
+    },
+    {
+      "variable_x": "color_temperature_K",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "4500K",
+      "value": 6.2,
+      "unit": "g plant⁻¹"
+    },
+    {
+      "variable_x": "color_temperature_K",
+      "variable_y": "total_dry_weight_g_per_plant",
+      "treatment": "3500K",
+      "value": 5.9,
+      "unit": "g plant⁻¹"
+    }
+  ],
+  "key_findings": [
+    "3500K produced higher area yield despite slightly lower per-plant dry weight",
+    "Warmer color temperature (3500K) may promote reproductive growth over vegetative mass"
+  ]
+}
